@@ -23,7 +23,7 @@ or data layer; copy is written inline in each component.
 | `Navigation.tsx` | Fixed header, nav links, CV download |
 | `Hero.tsx` | Name, role, headline stats |
 | `About.tsx` | Biography, education, location, contact and background cards |
-| `Experience.tsx` | Dematic role, quantified achievements, AI tooling adoption, freelance, BCS |
+| `Experience.tsx` | Jisc role (current), Dematic role, quantified achievements, AI tooling adoption, freelance, BCS |
 | `Projects.tsx` | Six project cards, each with year, stack and links |
 | `Skills.tsx` | Skill categories, plus groupings by actual depth of use |
 | `Contact.tsx` | Contact details and a mailto backed message form |

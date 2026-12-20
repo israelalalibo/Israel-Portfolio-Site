@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import {
   Building2,
   Briefcase,
+  Landmark,
   Users,
   Gauge,
   ShieldCheck,
@@ -62,6 +63,12 @@ const Experience = () => {
     },
   ];
 
+  const jiscResponsibilities = [
+    'Joined the Cerberus team, building and maintaining software for HESA higher education sector data.',
+    'C# and .NET Framework, with Azure DevOps for sprint delivery, testing and deployment, and Terraform for infrastructure.',
+    'Coming up to speed on an established production codebase and contributing through refinement, daily standups and sprint retrospectives.',
+  ];
+
   const dematicResponsibilities = [
     'Real time, event based warehouse and supply chain automation systems for Amazon, Tesco and Ocado.',
     'C#, C++ and .NET Core services backed by SQL Server, deployed through Azure and Azure DevOps with Docker and CI/CD.',
@@ -107,8 +114,9 @@ const Experience = () => {
           <p className="text-camel font-semibold text-lg mb-2">Where I've Worked</p>
           <h2 className="text-4xl font-bold text-navy">Experience</h2>
           <p className="text-gray-600 mt-4 max-w-2xl mx-auto">
-            Two years of commercial engineering on production systems that recognisable enterprise
-            names depend on, alongside paid client delivery of my own.
+            Now building software for HESA higher education data at Jisc, after two years of
+            commercial engineering on production systems that recognisable enterprise names depend
+            on, alongside paid client delivery of my own.
           </p>
         </div>
 
@@ -131,6 +139,45 @@ const Experience = () => {
         </div>
 
         {/* Current Role */}
+        <div className="bg-off-white rounded-2xl p-8 mb-8 reveal border-l-4 border-camel">
+          <div className="flex flex-col sm:flex-row sm:items-start gap-5">
+            <div className="p-3 bg-camel text-white rounded-xl self-start">
+              <Landmark className="w-6 h-6" />
+            </div>
+            <div className="flex-1">
+              <div className="flex flex-wrap items-baseline justify-between gap-2">
+                <h3 className="text-2xl font-bold text-navy">Software Developer</h3>
+                <span className="text-sm font-medium text-charcoal bg-camel/15 px-3 py-1 rounded-full">
+                  November 2026 to present
+                </span>
+              </div>
+              <p className="text-charcoal font-medium mt-1">Jisc, Manchester</p>
+              <p className="text-gray-600 mt-4 leading-relaxed">
+                Jisc is the UK's digital, data and technology agency for tertiary education and
+                research. I am on the Cerberus team, which builds and maintains software for HESA
+                higher education sector data, the data that universities across the UK depend on.
+                We work in Agile sprints on Azure DevOps.
+              </p>
+              <ul className="mt-5 space-y-3">
+                {jiscResponsibilities.map((item) => (
+                  <li key={item} className="flex gap-3 text-gray-600 leading-relaxed">
+                    <span className="mt-2 w-1.5 h-1.5 rounded-full bg-camel shrink-0" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+              <div className="flex flex-wrap gap-2 mt-6">
+                {['C#', '.NET Framework', 'Azure DevOps', 'Terraform', 'Agile'].map((tag) => (
+                  <span key={tag} className="skill-tag">
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Previous Role */}
         <div className="bg-off-white rounded-2xl p-8 mb-8 reveal">
           <div className="flex flex-col sm:flex-row sm:items-start gap-5">
             <div className="p-3 bg-navy text-white rounded-xl self-start">

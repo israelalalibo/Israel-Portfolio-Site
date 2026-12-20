@@ -40,11 +40,18 @@ const About = () => {
 
             <div className="space-y-4 text-gray-600 leading-relaxed reveal">
               <p>
-                Software Engineer with two years of commercial experience at Dematic (KION Group),
-                where I built real time, event based warehouse and supply chain automation systems
-                for Ocado, Amazon and Tesco. The work covered C# and C++ services, WMS and ERP
-                integrations, and customer facing terminal software that drives physical material
-                handling hardware over low level protocols.
+                I am a Software Developer at Jisc, the UK's digital, data and technology agency for
+                tertiary education and research. I joined the Cerberus team in November 2026, building
+                and maintaining software for HESA higher education sector data in Agile sprints on
+                Azure DevOps. The stack is C# and .NET Framework, with Terraform for infrastructure,
+                and I am currently getting to grips with an established production codebase.
+              </p>
+              <p>
+                Before Jisc I spent two years at Dematic (KION Group), building real time, event
+                based warehouse and supply chain automation systems for Ocado, Amazon and Tesco. The
+                work covered C# and C++ services, WMS and ERP integrations, and customer facing
+                terminal software that drives physical material handling hardware over low level
+                protocols.
               </p>
               <p>
                 I tend to pick up the work nobody has claimed. Security had no clear owner on my team,
@@ -137,7 +144,7 @@ const About = () => {
                 <div>
                   <h3 className="font-semibold text-navy text-lg">Location</h3>
                   <p className="text-charcoal mt-1">Manchester, UK</p>
-                  <p className="text-gray-500 text-sm">Available for office & remote roles</p>
+                  <p className="text-gray-500 text-sm">Software Developer at Jisc, Manchester</p>
                   <p className="text-gray-500 text-sm">
                     Right to work in the UK, no sponsorship required currently; may require
                     sponsorship in future.

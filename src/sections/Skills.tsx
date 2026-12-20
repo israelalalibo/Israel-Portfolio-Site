@@ -47,7 +47,7 @@ const Skills = () => {
     {
       name: 'Backend & Enterprise',
       icon: <Server className="w-6 h-6" />,
-      skills: ['C#', 'C++', '.NET Core', 'ASP.NET Core', 'REST API Design', 'Node.js', 'Express', 'Python', 'PHP', 'Symfony', 'Entity Framework', 'n-tier Architecture'],
+      skills: ['C#', 'C++', '.NET Core', '.NET Framework', 'ASP.NET Core', 'REST API Design', 'Node.js', 'Express', 'Python', 'PHP', 'Symfony', 'Entity Framework', 'n-tier Architecture'],
       color: 'navy',
     },
     {
@@ -65,7 +65,7 @@ const Skills = () => {
     {
       name: 'Cloud, DevOps & CI/CD',
       icon: <Wrench className="w-6 h-6" />,
-      skills: ['Azure', 'Azure DevOps', 'Git', 'CI/CD Pipelines', 'Docker', 'Automated Testing', 'Locust'],
+      skills: ['Azure', 'Azure DevOps', 'Terraform', 'Infrastructure as Code', 'Git', 'CI/CD Pipelines', 'Docker', 'Automated Testing', 'Locust'],
       color: 'navy',
     },
     {
@@ -85,8 +85,8 @@ const Skills = () => {
   const skillTiers = [
     {
       name: 'Commercial',
-      note: 'Used daily in two years of paid production work at Dematic',
-      skills: ['C#', 'C++', '.NET Core', 'SQL Server', 'Azure', 'Azure DevOps', 'Docker', 'CI/CD', 'Git', 'Agile & Scrum'],
+      note: 'Used daily in paid production work at Jisc and, for two years, at Dematic',
+      skills: ['C#', 'C++', '.NET Core', '.NET Framework', 'SQL Server', 'Azure', 'Azure DevOps', 'Docker', 'CI/CD', 'Git', 'Agile & Scrum'],
     },
     {
       name: 'Projects & Freelance',
@@ -112,8 +112,8 @@ const Skills = () => {
           <p className="text-camel font-semibold text-lg mb-2">What I Do</p>
           <h2 className="text-4xl font-bold text-navy">Technical Skills</h2>
           <p className="text-gray-600 mt-4 max-w-2xl mx-auto">
-            C#, C++, .NET Core and SQL Server in commercial production work, TypeScript and Next.js in
-            client delivery, and AI tooling in both. Grouped below by how deep each one actually goes.
+            C#, .NET, SQL Server and Azure DevOps in commercial production work, TypeScript and
+            Next.js in client delivery, and AI tooling in both. Grouped below by how deep each one actually goes.
           </p>
         </div>
 
